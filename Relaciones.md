@@ -1,0 +1,1 @@
+[Relaciones Antonio ](https://stackoverflow.com/questions/21284175/how-to-make-two-column-as-a-primary-key-in-hibernate-annotation-class)
